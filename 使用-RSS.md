@@ -4,7 +4,9 @@
 默认选项，关闭 rss。
 ### rss: default
 
-使用 `hexo-generator-feed` 生成的 Feed(默认生成 atom.xml 文件)。需要安装 `hexo-generator-feed` 插件：
+使用 `hexo-generator-feed` 生成的 Feed(默认生成 atom.xml 文件)。
+
+需要安装 `hexo-generator-feed` 插件：
 
 ```
 npm install hexo-generator-feed --save
