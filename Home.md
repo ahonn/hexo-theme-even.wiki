@@ -9,7 +9,7 @@ npm install install hexo-renderer-scss --save
 将主题下载到 `/themes` 目录下：
 
 ```
-git clone https://github.com/ahonn/hexo-theme-even theme/even
+git clone https://github.com/ahonn/hexo-theme-even themes/even
 ```
 
 至此，Even 就安装到了你的博客中。
