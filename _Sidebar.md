@@ -1,5 +1,6 @@
 # 主题文档
 - [安装与使用](https://github.com/ahonn/hexo-theme-even/wiki)
+- [设置站点语言](https://github.com/ahonn/hexo-theme-even/wiki/%E8%AE%BE%E7%BD%AE%E7%AB%99%E7%82%B9%E8%AF%AD%E8%A8%80)
 - [添加标签页](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E6%A0%87%E7%AD%BE%E9%A1%B5)
 - [添加分类页](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E5%88%86%E7%B1%BB%E9%A1%B5)
 - [添加自定义页面](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E8%87%AA%E5%AE%9A%E4%B9%89%E9%A1%B5%E9%9D%A2)
