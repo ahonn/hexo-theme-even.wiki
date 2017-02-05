@@ -1,4 +1,4 @@
-修改主题配置文件（`_config.yml`）的 theme 中的 rss 字段：
+修改主题配置文件（`_config.yml`）中的 rss 字段：
 ### rss: false
 
 默认选项，关闭 rss。
