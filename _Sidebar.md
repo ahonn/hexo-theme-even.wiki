@@ -7,6 +7,7 @@
 - [添加首页文章阅读全文](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E9%A6%96%E9%A1%B5%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB%E5%85%A8%E6%96%87)
 - [修改页面显示文章数量](https://github.com/ahonn/hexo-theme-even/wiki/%E4%BF%AE%E6%94%B9%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E6%96%87%E7%AB%A0%E6%95%B0%E9%87%8F)
 - [开启站内搜索](https://github.com/ahonn/hexo-theme-even/wiki/%E5%BC%80%E5%90%AF%E7%AB%99%E5%86%85%E6%90%9C%E7%B4%A2)
+- [设置移动端导航](https://github.com/ahonn/hexo-theme-even/wiki/%E8%AE%BE%E7%BD%AE%E7%A7%BB%E5%8A%A8%E7%AB%AF%E5%AF%BC%E8%88%AA)
 - [添加统计分析](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90)
 - [添加评论服务](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E8%AF%84%E8%AE%BA%E6%9C%8D%E5%8A%A1)
 - [设置底部社交链接](https://github.com/ahonn/hexo-theme-even/wiki/%E8%AE%BE%E7%BD%AE%E5%BA%95%E9%83%A8%E7%A4%BE%E4%BA%A4%E9%93%BE%E6%8E%A5)
