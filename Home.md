@@ -3,7 +3,7 @@
 安装 `hexo-renderer-scss` 插件：
 
 ```
-npm install install hexo-renderer-scss --save
+npm install hexo-renderer-scss --save
 ```
 
 将主题下载到 `/themes` 目录下：
