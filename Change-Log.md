@@ -14,7 +14,7 @@
 
 ### 2017-08-22
 - 添加社交链接 douban
-- 添加有言评论支持，#167（感谢 [ColMugX](https://github.com/ColMugX)）
+- 添加搜狐畅言评论支持，#167（感谢 [ColMugX](https://github.com/ColMugX)）
 
 ### 2017-08-18
 - 修复文章包含图片时目录滑动错误， #160
