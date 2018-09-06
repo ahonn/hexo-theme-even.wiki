@@ -4,6 +4,7 @@
 - [添加标签页](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E6%A0%87%E7%AD%BE%E9%A1%B5)
 - [添加分类页](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E5%88%86%E7%B1%BB%E9%A1%B5)
 - [添加自定义页面](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E8%87%AA%E5%AE%9A%E4%B9%89%E9%A1%B5%E9%9D%A2)
+- [使用归档页布局作为首页](https://github.com/ahonn/hexo-theme-even/wiki/%E4%BD%BF%E7%94%A8%E5%BD%92%E6%A1%A3%E9%A1%B5%E5%B8%83%E5%B1%80%E4%BD%9C%E4%B8%BA%E9%A6%96%E9%A1%B5)
 - [添加首页文章阅读全文](https://github.com/ahonn/hexo-theme-even/wiki/%E6%B7%BB%E5%8A%A0%E9%A6%96%E9%A1%B5%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB%E5%85%A8%E6%96%87)
 - [修改页面显示文章数量](https://github.com/ahonn/hexo-theme-even/wiki/%E4%BF%AE%E6%94%B9%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E6%96%87%E7%AB%A0%E6%95%B0%E9%87%8F)
 - [设置图片弹出层展示](https://github.com/ahonn/hexo-theme-even/wiki/%E8%AE%BE%E7%BD%AE%E5%9B%BE%E7%89%87%E5%BC%B9%E5%87%BA%E5%B1%82%E5%B1%95%E7%A4%BA)
