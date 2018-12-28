@@ -18,6 +18,8 @@
 - [设置站点建立时间](https://github.com/ahonn/hexo-theme-even/wiki/%E8%AE%BE%E7%BD%AE%E7%AB%99%E7%82%B9%E5%BB%BA%E7%AB%8B%E6%97%B6%E9%97%B4)
 - [设置 RSS](https://github.com/ahonn/hexo-theme-even/wiki/%E8%AE%BE%E7%BD%AE-RSS)
 
+- [FAQ](https://github.com/ahonn/hexo-theme-even/wiki/FAQ)
+
 ## 自定义样式
 - [修改主题颜色](https://github.com/ahonn/hexo-theme-even/wiki/%E4%BF%AE%E6%94%B9%E4%B8%BB%E9%A2%98%E9%A2%9C%E8%89%B2)
 
